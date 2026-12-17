@@ -1,0 +1,6 @@
+{
+  "name": "TOO MUCH — A Narrative Pixel Runner",
+  "description": "A short pixel-art side-scrolling narrative game following a woman from childhood to adulthood across five distinct life phases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
